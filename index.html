@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Energy | More Than Just Fuel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542442828-287217bfb8a2?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .price-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-2">
+                        <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white">
+                            <i class="fas fa-gas-pump text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-extrabold tracking-tight text-slate-800">NexGen<span class="text-blue-600">Energy</span></span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-blue-600 font-medium transition">Home</a>
+                    <a href="#prices" class="text-slate-600 hover:text-blue-600 font-medium transition">Prices</a>
+                    <a href="#services" class="text-slate-600 hover:text-blue-600 font-medium transition">Services</a>
+                    <a href="#locations" class="text-slate-600 hover:text-blue-600 font-medium transition">Locations</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Find Station</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-slate-600 p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 p-4 space-y-4 shadow-xl">
+            <a href="#home" class="block text-slate-600 font-medium">Home</a>
+            <a href="#prices" class="block text-slate-600 font-medium">Prices</a>
+            <a href="#services" class="block text-slate-600 font-medium">Services</a>
+            <a href="#locations" class="block text-slate-600 font-medium">Locations</a>
+        </div>
+    </nav>
+
+    <header id="home" class="relative h-screen flex items-center hero-gradient pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl text-white">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-blue-600/20 border border-blue-400/30 text-blue-300 font-semibold text-sm mb-6 uppercase tracking-wider backdrop-blur-sm">Open 24/7 Nationwide</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Fueling Your <br><span class="text-blue-400 underline decoration-4 underline-offset-8">Next Journey</span></h1>
+                <p class="text-xl text-slate-200 mb-10 leading-relaxed max-w-lg">Experience premium fuel, ultra-fast EV charging, and a curated convenience market designed for the modern traveler.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition transform active:scale-95 shadow-xl shadow-blue-900/20">
+                        <i class="fas fa-map-marker-alt"></i> Find Nearest Station
+                    </button>
+                    <button class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition">
+                        View Fuel Prices
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="prices" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Current Fuel Rates</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Updated every 30 minutes to ensure you get the most competitive rates in the region.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <!-- Regular -->
+                <div class="price-card p-8 rounded-3xl bg-slate-50 border border-slate-100 shadow-sm text-center">
+                    <span class="text-sm font-bold text-slate-400 uppercase tracking-widest">Regular 87</span>
+                    <div class="my-4">
+                        <span class="text-4xl font-black text-slate-900">$3.45</span>
+                        <span class="text-slate-400 text-sm italic">/gal</span>
+                    </div>
+                    <div class="text-green-500 text-sm font-bold flex items-center justify-center gap-1">
+                        <i class="fas fa-caret-down"></i> -0.02
+                    </div>
+                </div>
+                <!-- Premium -->
+                <div class="price-card p-8 rounded-3xl bg-blue-50 border border-blue-100 shadow-sm text-center relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white px-3 py-1 text-xs font-bold rounded-bl-xl">POPULAR</div>
+                    <span class="text-sm font-bold text-blue-600 uppercase tracking-widest">Premium 93</span>
+                    <div class="my-4">
+                        <span class="text-4xl font-black text-slate-900">$4.12</span>
+                        <span class="text-slate-400 text-sm italic">/gal</span>
+                    </div>
+                    <div class="text-red-500 text-sm font-bold flex items-center justify-center gap-1">
+                        <i class="fas fa-caret-up"></i> +0.05
+                    </div>
+                </div>
+                <!-- Diesel -->
+                <div class="price-card p-8 rounded-3xl bg-slate-50 border border-slate-100 shadow-sm text-center">
+                    <span class="text-sm font-bold text-slate-400 uppercase tracking-widest">Diesel</span>
+                    <div class="my-4">
+                        <span class="text-4xl font-black text-slate-900">$3.98</span>
+                        <span class="text-slate-400 text-sm italic">/gal</span>
+                    </div>
+                    <div class="text-slate-400 text-sm font-bold flex items-center justify-center gap-1">
+                        <i class="fas fa-minus"></i> Stable
+                    </div>
+                </div>
+                <!-- EV Charging -->
+                <div class="price-card p-8 rounded-3xl bg-emerald-50 border border-emerald-100 shadow-sm text-center">
+                    <span class="text-sm font-bold text-emerald-600 uppercase tracking-widest">EV HyperCharge</span>
+                    <div class="my-4">
+                        <span class="text-4xl font-black text-slate-900">$0.28</span>
+                        <span class="text-slate-400 text-sm italic">/kWh</span>
+                    </div>
+                    <div class="text-emerald-500 text-sm font-bold flex items-center justify-center gap-1">
+                        <i class="fas fa-bolt"></i> 350kW Available
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Beyond the Pump</h2>
+                    <p class="text-slate-400 text-lg">We've redesigned the pit stop experience. From gourmet coffee to professional detailing, we have everything you need to recharge.</p>
+                </div>
+                <button class="border border-slate-700 hover:bg-slate-800 px-6 py-3 rounded-xl font-semibold transition">View All Services</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Convenience Store -->
+                <div class="group relative rounded-3xl overflow-hidden h-80">
+                    <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&q=80&w=800" alt="Convenience Store" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent p-8 flex flex-col justify-end">
+                        <div class="w-12 h-12 bg-white/20 backdrop-blur-md rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-shopping-basket text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">24/7 Fresh Market</h3>
+                        <p class="text-slate-300 text-sm">Gourmet coffee, hot snacks, and daily essentials.</p>
+                    </div>
+                </div>
+                <!-- Car Wash -->
+                <div class="group relative rounded-3xl overflow-hidden h-80">
+                    <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&q=80&w=800" alt="Car Wash" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent p-8 flex flex-col justify-end">
+                        <div class="w-12 h-12 bg-white/20 backdrop-blur-md rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-soap text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Eco-Shine Wash</h3>
+                        <p class="text-slate-300 text-sm">Ceramic coating and touchless laser technology.</p>
+                    </div>
+                </div>
+                <!-- EV Charging -->
+                <div class="group relative rounded-3xl overflow-hidden h-80">
+                    <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=800" alt="EV Charging" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent p-8 flex flex-col justify-end">
+                        <div class="w-12 h-12 bg-white/20 backdrop-blur-md rounded-lg flex items-center justify-center mb-4">
+                            <i class="fas fa-charging-station text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">HyperCharge Pro</h3>
+                        <p class="text-slate-300 text-sm">0-80% charge in under 20 minutes for any EV.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-blue-600 rounded-[3rem] p-12 md:p-20 text-white flex flex-col md:flex-row items-center justify-between gap-12 overflow-hidden relative">
+                <div class="absolute -top-24 -left-24 w-64 h-64 bg-blue-400/20 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+                
+                <div class="relative z-10 max-w-lg">
+                    <h2 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">Save 10¢ Every Gallon with NexGen Rewards</h2>
+                    <p class="text-blue-100 text-xl mb-8">Join 2 million members saving daily. Earn points on every purchase and redeem them for fuel, coffee, or car washes.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-white text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-slate-100 transition shadow-xl">Join for Free</button>
+                        <button class="bg-blue-700 text-white border border-blue-500 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-blue-800 transition">How it Works</button>
+                    </div>
+                </div>
+                <div class="relative z-10 w-full md:w-auto">
+                    <div class="bg-white rounded-3xl p-4 shadow-2xl rotate-3 max-w-[300px] mx-auto">
+                        <div class="bg-slate-900 rounded-2xl p-6 h-48 flex flex-col justify-between">
+                            <div class="flex justify-between items-start">
+                                <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white">
+                                    <i class="fas fa-gas-pump text-xs"></i>
+                                </div>
+                                <span class="text-[10px] text-slate-400 font-mono">NexGen Energy</span>
+                            </div>
+                            <div>
+                                <p class="text-slate-500 text-[10px] uppercase mb-1">Total Points</p>
+                                <p class="text-white text-2xl font-bold tracking-widest">12,450</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 px-2">
+                            <p class="text-slate-800 font-bold">John Doe</p>
+                            <p class="text-slate-400 text-xs">Member since 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="locations" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Find Us Near You</h2>
+                    <p class="text-slate-600 mb-10 text-lg">With over 500 locations nationwide, we're never more than a few miles away. Open 24 hours, 7 days a week, 365 days a year.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4 p-6 bg-white rounded-2xl shadow-sm border border-slate-100 transition hover:shadow-md">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-pin"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Downtown Central</h4>
+                                <p class="text-slate-500 text-sm">123 Main St, Metro City, MC 10001</p>
+                                <span class="text-green-500 text-xs font-bold mt-2 inline-block">OPEN NOW</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-6 bg-white rounded-2xl shadow-sm border border-slate-100 transition hover:shadow-md opacity-70">
+                            <div class="w-12 h-12 bg-slate-100 text-slate-400 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-pin"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Airport Road Express</h4>
+                                <p class="text-slate-500 text-sm">456 Terminal Ave, Sky City, MC 10005</p>
+                                <span class="text-blue-500 text-xs font-bold mt-2 inline-block">COMING SOON</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-10">
+                        <button class="text-blue-600 font-bold flex items-center gap-2 group">
+                            Explore full map <i class="fas fa-arrow-right transition group-hover:translate-x-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="h-[500px] bg-slate-200 rounded-[2.5rem] overflow-hidden shadow-inner relative border-8 border-white">
+                    <!-- Placeholder for Map -->
+                    <div class="absolute inset-0 bg-[url('https://placehold.co/800x600/e2e8f0/64748b?text=Interactive+Map+View')] bg-cover bg-center"></div>
+                    <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur p-4 rounded-2xl shadow-lg border border-white">
+                        <div class="flex items-center gap-4">
+                            <div class="flex-1">
+                                <input type="text" placeholder="Enter Zip Code" class="w-full bg-transparent border-none focus:ring-0 text-slate-900 font-medium">
+                            </div>
+                            <button class="bg-slate-900 text-white px-6 py-2 rounded-xl font-bold">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-950 text-white pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-8">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white">
+                            <i class="fas fa-gas-pump text-sm"></i>
+                        </div>
+                        <span class="text-xl font-extrabold tracking-tight">NexGen<span class="text-blue-600">Energy</span></span>
+                    </div>
+                    <p class="text-slate-400 mb-8 leading-relaxed">Pioneering the future of energy for vehicles of all types. Sustainable, efficient, and customer-first.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-8 text-lg">Company</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="#" class="hover:text-blue-400 transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Sustainability</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Press Center</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-8 text-lg">Resources</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="#" class="hover:text-blue-400 transition">Help Center</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">App Download</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Fleet Solutions</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Contact Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-8 text-lg">Stay Updated</h4>
+                    <p class="text-slate-400 mb-6">Get notified about fuel price drops in your area.</p>
+                    <form class="space-y-4" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Email Address" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-600 transition">
+                        <button class="w-full bg-blue-600 hover:bg-blue-700 py-3 rounded-xl font-bold transition">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-slate-500 text-sm">© 2024 NexGen Energy Corp. All rights reserved.</p>
+                <div class="flex gap-8 text-sm text-slate-500">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Simple animation for prices (mock real-time feel)
+        setInterval(() => {
+            const priceTags = document.querySelectorAll('.price-card span.text-4xl');
+            const randomIdx = Math.floor(Math.random() * priceTags.length);
+            const tag = priceTags[randomIdx];
+            
+            // Add a subtle flicker effect
+            tag.classList.add('text-blue-400');
+            setTimeout(() => tag.classList.remove('text-blue-400'), 500);
+        }, 8000);
+
+        // Smooth Navbar Shrink on Scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('h-16');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16');
+            }
+        });
+    </script>
+</body>
+</html>
